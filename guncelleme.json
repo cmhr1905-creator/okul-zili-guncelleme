@@ -1,9 +1,9 @@
 {
-  "surum": "3.21.0",
-  "deb": "https://github.com/cmhr1905-creator/okul-zili-guncelleme/releases/download/v3.21.0/bilsem-zil_3.21.0_all.deb",
+  "surum": "3.21.1",
+  "deb": "https://github.com/cmhr1905-creator/okul-zili-guncelleme/releases/download/v3.21.1/bilsem-zil_3.21.1_all.deb",
   "yedek_deb": [
-    "https://okul-zili-guncelleme.web.app/bilsem-zil_3.21.0_all.deb"
+    "https://okul-zili-guncelleme.web.app/bilsem-zil_3.21.1_all.deb"
   ],
-  "sha256": "4a104d21c93a01b5a4039ed33b806c81ef1f2bc34f66ef68de5d07042c835697",
-  "notlar": "Tanıtım modu: Ayarlar → Tanıtım modu ile ders dışı saatlerde zilleri, teneffüs ekranını ve araçları gösterebilirsiniz. Ses ölçerin Açık/Kapalı düğmesi artık ders dışında da çalışıyor; kapatıp açınca mikrofon kopmuyor."
+  "sha256": "fbecb5976d02e5f50abdfff313519b21e966fe17182fb540a8d9a4b951abd464",
+  "notlar": "Uygulamanın adı artık Sınıf Zili. Ayarlarınız ve eşleşmiş telefonlar aynen kalır."
 }

@@ -1,9 +1,9 @@
 {
-  "surum": "3.21.1",
-  "deb": "https://github.com/cmhr1905-creator/okul-zili-guncelleme/releases/download/v3.21.1/bilsem-zil_3.21.1_all.deb",
+  "surum": "3.22.0",
+  "deb": "https://github.com/cmhr1905-creator/okul-zili-guncelleme/releases/download/v3.22.0/bilsem-zil_3.22.0_all.deb",
   "yedek_deb": [
-    "https://okul-zili-guncelleme.web.app/bilsem-zil_3.21.1_all.deb"
+    "https://okul-zili-guncelleme.web.app/bilsem-zil_3.22.0_all.deb"
   ],
-  "sha256": "fbecb5976d02e5f50abdfff313519b21e966fe17182fb540a8d9a4b951abd464",
-  "notlar": "Uygulamanın adı artık Sınıf Zili. Ayarlarınız ve eşleşmiş telefonlar aynen kalır."
+  "sha256": "f2661f382eb55970bae29f2c9ea714cd8f22a0a8b7b75fb40ab1dfcf18ac26cc",
+  "notlar": "Yeni: Araçlar'da Kutla sekmesi. Alkışa konfeti, ritimle üç alkışa havai fişek; hep bir ağızdan bağırınca şişip patlayan balon; sessizlikte beliren ateşböcekleri; ince ve kalın sesle uçan robot. Derste sınıf alkışlayınca konfeti açık olan her şeyin üstünde patlar (Ayarlar → Sınıf araçları → Kutlama'dan kapatılabilir). Ses kaydedilmez."
 }

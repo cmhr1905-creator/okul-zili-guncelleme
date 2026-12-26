@@ -1,9 +1,9 @@
 {
-  "surum": "3.22.0",
-  "deb": "https://github.com/cmhr1905-creator/okul-zili-guncelleme/releases/download/v3.22.0/bilsem-zil_3.22.0_all.deb",
+  "surum": "3.23.0",
+  "deb": "https://github.com/cmhr1905-creator/okul-zili-guncelleme/releases/download/v3.23.0/bilsem-zil_3.23.0_all.deb",
   "yedek_deb": [
-    "https://okul-zili-guncelleme.web.app/bilsem-zil_3.22.0_all.deb"
+    "https://okul-zili-guncelleme.web.app/bilsem-zil_3.23.0_all.deb"
   ],
-  "sha256": "f2661f382eb55970bae29f2c9ea714cd8f22a0a8b7b75fb40ab1dfcf18ac26cc",
-  "notlar": "Yeni: Araçlar'da Kutla sekmesi. Alkışa konfeti, ritimle üç alkışa havai fişek; hep bir ağızdan bağırınca şişip patlayan balon; sessizlikte beliren ateşböcekleri; ince ve kalın sesle uçan robot. Derste sınıf alkışlayınca konfeti açık olan her şeyin üstünde patlar (Ayarlar → Sınıf araçları → Kutlama'dan kapatılabilir). Ses kaydedilmez."
+  "sha256": "0e0fffbb5dcc09434a65c18aa54878ba542b80e817fdf474fb0a0159a36cb811",
+  "notlar": "CO₂ ölçümleri artık kaydediliyor: sensör kutusu bağlıyken her dakika, ders ve teneffüs bilgisiyle Belgeler/Sınıf Zili CO2 Kayıtları klasörüne günlük bir tablo (Excel/LibreOffice) yazılır. Ayarlar → Sınıf sensörü → Ölçüm kaydı. Tanıtım kutusundaki tarih yazısı düzeltildi."
 }

@@ -1,9 +1,9 @@
 {
-  "surum": "3.23.0",
-  "deb": "https://github.com/cmhr1905-creator/okul-zili-guncelleme/releases/download/v3.23.0/bilsem-zil_3.23.0_all.deb",
+  "surum": "3.24.0",
+  "deb": "https://github.com/cmhr1905-creator/okul-zili-guncelleme/releases/download/v3.24.0/bilsem-zil_3.24.0_all.deb",
   "yedek_deb": [
-    "https://okul-zili-guncelleme.web.app/bilsem-zil_3.23.0_all.deb"
+    "https://okul-zili-guncelleme.web.app/bilsem-zil_3.24.0_all.deb"
   ],
-  "sha256": "0e0fffbb5dcc09434a65c18aa54878ba542b80e817fdf474fb0a0159a36cb811",
-  "notlar": "CO₂ ölçümleri artık kaydediliyor: sensör kutusu bağlıyken her dakika, ders ve teneffüs bilgisiyle Belgeler/Sınıf Zili CO2 Kayıtları klasörüne günlük bir tablo (Excel/LibreOffice) yazılır. Ayarlar → Sınıf sensörü → Ölçüm kaydı. Tanıtım kutusundaki tarih yazısı düzeltildi."
+  "sha256": "c88ec0840435734592a486b570f946da25745bc75cfb90d0d5b09c167860e657",
+  "notlar": "Şeritteki CO₂ göstergesi canlandı: sensör bağlanınca yayla belirir, altındaki ince çubuk havanın durumuna göre dolar, yeşil-sarı-kırmızı arasında renk yumuşakça geçer. Göstergeye dokununca Sınıf havası aracı açılır."
 }

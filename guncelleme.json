@@ -1,9 +1,9 @@
 {
-  "surum": "3.24.0",
-  "deb": "https://github.com/cmhr1905-creator/okul-zili-guncelleme/releases/download/v3.24.0/bilsem-zil_3.24.0_all.deb",
+  "surum": "3.25.0",
+  "deb": "https://github.com/cmhr1905-creator/okul-zili-guncelleme/releases/download/v3.25.0/bilsem-zil_3.25.0_all.deb",
   "yedek_deb": [
-    "https://okul-zili-guncelleme.web.app/bilsem-zil_3.24.0_all.deb"
+    "https://okul-zili-guncelleme.web.app/bilsem-zil_3.25.0_all.deb"
   ],
-  "sha256": "c88ec0840435734592a486b570f946da25745bc75cfb90d0d5b09c167860e657",
-  "notlar": "Şeritteki CO₂ göstergesi canlandı: sensör bağlanınca yayla belirir, altındaki ince çubuk havanın durumuna göre dolar, yeşil-sarı-kırmızı arasında renk yumuşakça geçer. Göstergeye dokununca Sınıf havası aracı açılır."
+  "sha256": "72f2cd6cc78988bf4a3a6bf487f526c8fd827ce4902495727dc0e17c3ca9979e",
+  "notlar": "Saat artık yapraklı (flip): dakika değişince rakamın üst yarısı öne devrilip yenisini açar. Kenar şeridinde ve teneffüs ekranında."
 }
